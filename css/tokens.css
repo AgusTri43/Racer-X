@@ -1,0 +1,72 @@
+/* ============================================================
+   RACER-X :: DESIGN TOKENS
+   Apex Red / Kinetic Obsidian Design System
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Share+Tech+Mono&family=Bebas+Neue&display=swap');
+
+:root {
+  /* --- Color Palette --- */
+  --apex-red:        #E10600;
+  --apex-red-dim:    #A00400;
+  --apex-red-glow:   rgba(225, 6, 0, 0.25);
+  --apex-red-border: rgba(225, 6, 0, 0.5);
+
+  --obsidian-900:    #080808;
+  --obsidian-800:    #0f0f0f;
+  --obsidian-700:    #151515;
+  --obsidian-600:    #1c1c1c;
+  --obsidian-500:    #252525;
+  --obsidian-400:    #333333;
+
+  --glass-bg:        rgba(15, 15, 15, 0.65);
+  --glass-bg-hover:  rgba(20, 20, 20, 0.80);
+  --glass-border:    rgba(255, 255, 255, 0.06);
+  --glass-border-hover: rgba(225, 6, 0, 0.4);
+
+  --text-primary:    #F0F0F0;
+  --text-secondary:  #888888;
+  --text-muted:      #444444;
+  --text-accent:     #E10600;
+
+  --status-green:    #00FF88;
+  --status-yellow:   #FFB800;
+  --status-red:      #E10600;
+
+  /* --- Typography --- */
+  --font-display:    'Bebas Neue', 'Arial Narrow', sans-serif;
+  --font-ui:         'Archivo Narrow', 'Arial Narrow', sans-serif;
+  --font-mono:       'Share Tech Mono', 'Courier New', monospace;
+
+  /* --- Spacing --- */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* --- Borders & Radius --- */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  /* --- Shadows --- */
+  --shadow-card:       0 4px 24px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255,255,255,0.03) inset;
+  --shadow-red-glow:   0 0 20px rgba(225, 6, 0, 0.2), 0 0 60px rgba(225, 6, 0, 0.08);
+  --shadow-red-active: 0 0 30px rgba(225, 6, 0, 0.4), 0 4px 24px rgba(0,0,0,0.8);
+
+  /* --- Transitions --- */
+  --transition-fast:   150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-mid:    280ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:   500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* --- Z-Index Layers --- */
+  --z-base:      0;
+  --z-card:      10;
+  --z-overlay:   50;
+  --z-nav:       100;
+  --z-hud:       200;
+  --z-modal:     300;
+}

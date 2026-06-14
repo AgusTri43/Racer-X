@@ -1,0 +1,47 @@
+{
+  "name": "racer-x",
+  "version": "0.1.0",
+  "description": "RACER-X — High-Performance Racing Command Center",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "cross-env NODE_ENV=development electron .",
+    "build": "electron-builder --win --mac --linux",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac"
+  },
+  "keywords": ["racing", "telemetry", "motorsport", "electron"],
+  "author": "CHIEF_ENG_01",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.0.0",
+    "cross-env": "^7.0.3"
+  },
+  "build": {
+    "appId": "com.racerx.app",
+    "productName": "RACER-X",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "pages/**/*",
+      "css/**/*",
+      "js/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/images/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/images/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  }
+}
